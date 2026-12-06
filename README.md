@@ -1,5 +1,7 @@
 # LaraSkrill Integration
 
+[![Tests](https://github.com/mdobydullah/laraskrill-integration/actions/workflows/tests.yml/badge.svg)](https://github.com/mdobydullah/laraskrill-integration/actions/workflows/tests.yml)
+
 A small Laravel 13 app that shows how to use [LaraSkrill](https://github.com/mdobydullah/laraskrill) to take payments and make refunds with Skrill.
 
 ## About LaraSkrill
@@ -25,7 +27,7 @@ Your customer pays on Skrill's secure Quick Checkout page, so card details never
 
 ## Run the Demo
 
-You need PHP 8.3 or higher and Composer.
+You need PHP 8.4 or higher and Composer.
 
 ```bash
 git clone https://github.com/mdobydullah/laraskrill-integration.git
